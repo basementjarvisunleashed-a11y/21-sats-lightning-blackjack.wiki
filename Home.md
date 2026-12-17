@@ -71,3 +71,12 @@ Every GitHub surface is accounted for — nothing is a blank tab:
 | [Releases](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/releases) | Versioned downloads |
 
 Latest maintenance: Dependabot action bumps reviewed 2026-12-17 — safe Node-24/CI-exercised majors merged, risky untested majors held with reasons on their PRs. Seed issues #11–#15 each carry a dated status comment; the board reflects Todo/In Progress honestly (nothing marked Done that is not done).
+
+## Frontend overhaul, social preview, local stack (2026-12-17)
+
+![21 Sats social preview](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/21-sats-social-preview.png)
+
+- **Call for frontend contributors:** [[Frontend Overhaul]] - fork/fix good-first issues [#26](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/26)-[#29](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/29), architecture/API contracts/design system in [docs/FRONTEND-OVERHAUL.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/FRONTEND-OVERHAUL.md). Recognition in PR/release notes/Discussions; frontend issues carry no bounty and no payment is promised (bug-bounty treasury not yet funded - see [[Frontend Overhaul]]).
+- **Social preview:** repo Settings preview uploaded; Pages-hosted copy [21-sats-social-preview.png](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/21-sats-social-preview.png) (1280x640) is the website `og:image`/`twitter:image`. Audit [#11](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/11), announcement [Discussions #22](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/22).
+- **Backend Bitcoin roadmap continues:** [#14 Sovereign operator](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14), [#13 Rail side](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/13); real sats gated until LND funded + proof cycle.
+- **Local stack / versions / platforms:** [docs/LOCAL-STACK.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/LOCAL-STACK.md) - Git, website, v1-v18, verified Windows/Apple macOS/Linux/extension release assets (7 tagged releases, 9 assets each, unsigned, SHA-256 on release page).
