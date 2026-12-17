@@ -1,7 +1,8 @@
-### 🃏 21 Sats Wiki
+### 21 Sats Wiki
 
 - [[Home]]
 - [[Getting Started]]
+- [[Why Self Sovereign]]
 - [[Counting Prediction Engine]]
 - [[Heatmap]]
 - [[Sovereign 100]]
@@ -16,11 +17,13 @@
 
 ### Play & build
 
-- [▶ Play free (Pages)](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/)
+- [Play free (Pages)](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/)
 - [README](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/README.md)
 - [Docs index](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/README.md)
+- [GitHub checklist](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/GITHUB-CHECKLIST.md)
 - [Discussions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions)
 - [Issues](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues)
+- [Project board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - [Releases](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/releases)
 
 *Free fake sats. Real sats gated. Safety first.*
