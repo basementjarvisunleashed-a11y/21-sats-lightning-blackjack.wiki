@@ -27,3 +27,7 @@
 - [Releases](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/releases)
 
 *Free fake sats. Real sats gated. Safety first.*
+
+- [Pull requests](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pulls)
+- [Actions / CI](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/actions)
+- [Security](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security)
