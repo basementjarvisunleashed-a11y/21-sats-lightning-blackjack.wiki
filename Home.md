@@ -52,3 +52,22 @@ The Wiki is the guided tour. The repo `docs/` folder is the deep reference, the 
 
 ---
 *Next: [[Getting Started]] - Help: [[FAQ]] - Safety first: [[Responsible Play]]*
+
+
+## Project status (updated 2026-12-17)
+
+Every GitHub surface is accounted for — nothing is a blank tab:
+
+| Surface | What lives there |
+|---|---|
+| [Code](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack) | README front door, `docs/` deep reference, `assets/` banner/social art |
+| [Issues](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues) | Seed work #11–#15 with acceptance criteria |
+| [Pull requests](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pulls) | Dependabot + docs PRs, reviewed for CI/diff/risk before merge |
+| [Discussions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions) | Announcements, Q&A, Ideas, Show and tell |
+| [Actions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/actions) | CI, CodeQL, Pages, Release workflows |
+| [Projects](https://github.com/users/basementjarvisunleashed-a11y/projects/2) | Roadmap & Release Board (Todo / In Progress / Done) |
+| [Wiki](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/wiki) | This guided tour |
+| [Security](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security) | Private vulnerability reporting, Dependabot, CodeQL, secret scanning |
+| [Releases](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/releases) | Versioned downloads |
+
+Latest maintenance: Dependabot action bumps reviewed 2026-12-17 — safe Node-24/CI-exercised majors merged, risky untested majors held with reasons on their PRs. Seed issues #11–#15 each carry a dated status comment; the board reflects Todo/In Progress honestly (nothing marked Done that is not done).
