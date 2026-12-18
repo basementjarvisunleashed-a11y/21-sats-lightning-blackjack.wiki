@@ -4,7 +4,7 @@
 
 **HGX Arcade by HGX Engineering.** Play Bitcoin games. Your keys. Your node.
 
-21 Sats is a free, open-source, Bitcoin-only blackjack arcade: provably-fair committed decks, a live card-counting + prediction engine with a prediction heatmap, a Steam-style lobby, Nostr identity (NIP-07/46/55), and a path to self-hosting on your own Bitcoin node + Lightning (LND). Current release: **v18.0.0**.
+21 Sats is a free, open-source, Bitcoin-only blackjack arcade: provably-fair committed decks, a live card-counting + prediction engine with a prediction heatmap, a Steam-style lobby, Nostr identity (NIP-07/46/55), and a path to self-hosting on your own Bitcoin node + Lightning (LND). Current release: **v19 spectator rail**.
 
 > Free play uses fake sats (21,000 free play sats on the hosted demo). Real-sats play is gated/locked by design - see [[Real Sats Runbook]] and [[Responsible Play]] before anything else. Nothing here is financial or gambling advice; counting/prediction output is educational and probabilistic, never a guarantee.
 
@@ -15,6 +15,7 @@
 | Play in 60 seconds | [[Getting Started]] |
 | Understand counting + predictions | [[Counting Prediction Engine]] |
 | Read the live grid | [[Heatmap]] |
+| Watch delayed + replay | [[Spectator Rail]] |
 | Sovereign 100 (self-custody) | [[Sovereign 100]] |
 | Bitcoin-Only 100 | [[Bitcoin Only 100]] |
 | Rail-Side 100 (table/rail) | [[Rail Side]] |
@@ -25,11 +26,11 @@
 | Limits, help, self-exclusion | [[Responsible Play]] |
 | Build with us | [[Contributing]] |
 
-## What is live (v18.0.0)
+## What is live (v19)
 
 - **Counting + prediction engine** - seven systems (Hi-Lo, KO, Omega II, Hi-Opt II, Zen, Mentor, Wong Halves), true count, EV, Kelly, Illustrious 18 deviations, insurance and surrender signals, live basic-strategy hint.
 - **Live prediction heatmap** - next-card, dealer-bust, hand-value, true-count and shoe-penetration grids.
-- **330-feature registry** across Sovereign 100 + Bitcoin-Only 100 + Rail-Side 100 + 30 engine extras; verify at `/api/features`. Audit-corrected status is published on the Pages site (e.g. Sovereign 79 live / 21 roadmap, Bitcoin-Only 79/21, Rail-Side 35 live / 65 roadmap) - the registry, not marketing copy, is the source of truth.
+- **340-feature registry** across Sovereign 100 + Bitcoin-Only 100 + Rail-Side 100 + 40 extras; verify at `/api/features`. Audit-corrected status is published on the Pages site (e.g. Sovereign 79 live / 21 roadmap, Bitcoin-Only 79/21, Rail-Side 35 live / 65 roadmap) - the registry, not marketing copy, is the source of truth.
 - **Provably fair** - SHA-256 committed decks, hash-chained hand history, verifiable proof (`/api/proof`).
 - **Table** - 1-5 multi-hand, five seats, side bets (perfect pairs, 21+3), strategy hints, PWA/offline free play.
 - **Identity & rails** - guest play with no account, NIP-07/46/55 signer support, Bitcoin node + Lightning design, Nostr.
@@ -93,3 +94,11 @@ Update to the frontend overhaul call above: the first slices are done. [PR #36](
 - **#11** presentation audit: lobby sections back inside `<body>`, one valid document tail
 
 Proof: 186/186 tests pass, including the new `tests/test_frontend_issues.py`. Details: [[Frontend Overhaul]], [Discussion #37](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/37), and [`docs/FRONTEND-FIXES-2026-12-18.md`](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/FRONTEND-FIXES-2026-12-18.md). Real sats remain gated until LND funding and the proof cycle - play sats only.
+
+## v19 Spectator Rail shipped (2026-12-18)
+
+[![Play](https://img.shields.io/badge/PLAY-GitHub_Pages-f7931a?style=for-the-badge&logo=github&logoColor=white)](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) [![Spectator Rail v19](https://img.shields.io/badge/SPECTATOR_RAIL-v19-8b5cf6?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/wiki/Spectator-Rail) [![Discussions](https://img.shields.io/badge/DISCUSSIONS-join_in-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions) [![Board](https://img.shields.io/badge/ROADMAP-board-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+
+[PR #38](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/38) merged, closing [#13](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/13): **30-second delayed spectator view** (hole card hidden, whitelist redaction, aggregate-only rail bets), **settled-hand replay** with recomputed proof hash, and rail etiquette. Health version **19**, registry **340**, spectator features **84 live / 16 roadmap** (honest). `ci.yml` now compiles `spectator19.py` and asserts `"version": 19`; PR #38 merged with **14/14 checks green**. Details: [[Spectator Rail]].
+
+**Every menu accounted (v19):** Code/README · Issues (#14 v20 open) · Pull requests (#38 merged) · Agents · Discussions (v19 announcement) · Actions (CI/CodeQL/Pages/Release) · Projects board (#13 + #38 Done) · Wiki (16 pages, incl. Spectator Rail) · Security and quality · Insights · Settings/Pages. **HGX structure:** HGX Arcade (21 Sats; Poker/Roulette/Dice coming-soon, future games slot in here) · HGX Engineering (parent) · Jarvis Estate is a separate project/division on the main profile.
