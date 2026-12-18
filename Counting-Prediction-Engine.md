@@ -51,3 +51,26 @@ Visual layer: [[Heatmap]].
 
 ---
 *[[Home]] · [[Getting Started]] · Next: [[Heatmap]]*
+
+
+## v18.1 blind-test re-run (2026-12-18, Issue #12 / PR #32)
+
+A fresh holdout re-run of the prediction engine, with the counting system **not** told which cards were coming: **58,500 holdout predictions** across **seven systems**, heatmap cells, and EV/Kelly vs shoe state. Full method, tables and reproducibility notes: https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/COUNTING-BLIND-TEST-V18.1.md
+
+Headline takeaways, stated plainly:
+
+- The engine's edge signal is **composition-dependent and small**: it tracks shoe state, it does not foresee cards. Variance still dominates any single session.
+- System choice (Hi-Lo vs KO vs Omega II vs Zen and the other systems tested) matters far less than **penetration, rules, and bet spread discipline**.
+- EV/Kelly outputs are only as honest as the shoe state fed into them; treat fractional Kelly with caps as a risk limiter, not a profit promise.
+- Heatmap cells are a visualization of the same estimates — see [[Heatmap]] for how to read them without fooling yourself.
+
+This supersedes the earlier blind-test numbers linked above. Reproduce it, argue with it in Discussions, and report any wrong number with the shoe state that produced it.
+
+
+### The numbers
+
+- **Exact composition** P(next ten): Brier **0.212406** vs constant base rate **0.213365**; exact beat base rate on **312/400 shoes**. The gain grows with penetration and is largest at 1 deck, smallest at 6 decks.
+- **Seven systems**: running counts matched an independent tag table at all 58,500 states (**0 mismatches**). Fitted TC -> P(ten) Brier: Hi-Opt II 0.212567 (best), Omega II 0.212685, Zen 0.212707, Mentor 0.212769, Hi-Lo 0.212861, Wong Halves 0.212866, KO 0.213089. Every system beats base rate; **none beats exact composition** — a count is a lossy compression of the shoe.
+- **Heatmap cells**: rank multiclass Brier 0.918912 vs base 0.923077; rank x suit grid Brier 0.976533, log loss 3.816656 vs 3.951244 base. Every cell renders its number as text, never colour alone.
+- **EV/Kelly: not validated, reported straight.** 83,420 hands (no splits/surrender/insurance, a labelled simplification): flat 1u ROI/unit **-1.81%**, ramp **-1.21%**, half-Kelly capped 12u **-1.28%**, all bootstrap 95% CIs below zero. The Kelly edge model (-0.50% + 0.50%/TC) is **not** validated by this simulation; ramp/Kelly only improved ROI per unit wagered vs flat. A splits/surrender/deviation simulation is the follow-up needed to test it fairly.
+- Real sats remain gated; nothing here changes that. Counting shifts odds at the margins. It does not beat variance.
