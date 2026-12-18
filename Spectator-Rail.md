@@ -14,11 +14,11 @@ Settled hands **replay** step by step — upcard, hidden hole, seat hands, deale
 
 ## Rail etiquette
 
-No pressure. Exits open. Do not signal seated players. See [[Responsible-Play]].
+No pressure. Exits open. Do not signal seated players. See [[Responsible Play]].
 
 ## Accessibility
 
-Lobby + table panels with aria-live narration, colour+number totals, and keyboard controls. See [[Frontend-Overhaul]].
+Lobby + table panels with aria-live narration, colour+number totals, and keyboard controls. See [[Frontend Overhaul]].
 
 ## API + proof
 
@@ -33,4 +33,4 @@ Lobby + table panels with aria-live narration, colour+number totals, and keyboar
 
 ## See also
 
-[[Home]] · [[Counting-Prediction-Engine]] · [[Heatmap]] · [[Bitcoin-and-Lightning]] · [[Rail-Side]] · [[FAQ]]
+[[Home]] · [[Counting Prediction Engine]] · [[Heatmap]] · [[Bitcoin Only 100]] · [[Rail Side]] · [[FAQ]]
