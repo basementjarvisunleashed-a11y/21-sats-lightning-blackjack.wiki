@@ -80,3 +80,16 @@ Latest maintenance: Dependabot action bumps reviewed 2026-12-17 — safe Node-24
 - **Social preview:** repo Settings preview uploaded; Pages-hosted copy [21-sats-social-preview.png](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/21-sats-social-preview.png) (1280x640) is the website `og:image`/`twitter:image`. Audit [#11](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/11), announcement [Discussions #22](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/22).
 - **Backend Bitcoin roadmap continues:** [#14 Sovereign operator](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14), [#13 Rail side](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/13); real sats gated until LND funded + proof cycle.
 - **Local stack / versions / platforms:** [docs/LOCAL-STACK.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/LOCAL-STACK.md) - Git, website, v1-v18, verified Windows/Apple macOS/Linux/extension release assets (7 tagged releases, 9 assets each, unsigned, SHA-256 on release page).
+
+
+## Frontend fixes shipped (2026-12-18)
+
+Update to the frontend overhaul call above: the first slices are done. [PR #36](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/36) merged on 2026-12-18 and closed [#11](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/11), [#26](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/26), [#27](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/27), [#28](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/28), and [#29](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/29). All five are in **Done** on the [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2/views/1).
+
+- **#26** semantic lobby design tokens (pixel-identical at 375 px)
+- **#27** aria-live announcements + visible focus and focus handoff for table actions
+- **#28** heat-map narrow-screen scrolling without hiding data
+- **#29** lobby loading / empty / error / retry states for the table list
+- **#11** presentation audit: lobby sections back inside `<body>`, one valid document tail
+
+Proof: 186/186 tests pass, including the new `tests/test_frontend_issues.py`. Details: [[Frontend Overhaul]], [Discussion #37](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/37), and [`docs/FRONTEND-FIXES-2026-12-18.md`](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/FRONTEND-FIXES-2026-12-18.md). Real sats remain gated until LND funding and the proof cycle - play sats only.
