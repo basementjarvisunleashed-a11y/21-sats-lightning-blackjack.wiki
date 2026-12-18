@@ -29,8 +29,8 @@ Lobby + table panels with aria-live narration, colour+number totals, and keyboar
 
 ## Honest gaps
 
-16 of the 100 spectator features are roadmap, not live. Real sats remain gated until the operator funds LND and passes the proof cycle. Next: [[Roadmap]] (#14, v20 sovereign operator).
+16 of the 100 spectator features are roadmap, not live. Real sats remain gated until the operator funds LND and passes the proof cycle. Next: [roadmap board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (#14, v20 sovereign operator).
 
 ## See also
 
-[[Home]] · [[Counting-Prediction-Engine]] · [[Heatmap]] · [[Provably-Fair]] · [[Money-Rails]] · [[FAQ]]
+[[Home]] · [[Counting-Prediction-Engine]] · [[Heatmap]] · [[Bitcoin-and-Lightning]] · [[Rail-Side]] · [[FAQ]]
