@@ -44,3 +44,15 @@ The heatmap turns the [[Counting Prediction Engine]] into a picture: colour = pr
 
 ---
 *[[Home]] · [[Counting Prediction Engine]] · Next: [[Sovereign 100]]*
+
+
+## v18.1 blind-test validation (2026-12-18, Issue #12 / PR #32)
+
+The heatmap cells were scored blind on holdout shoes (58,500 states) in the v18.1 re-run: https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/COUNTING-BLIND-TEST-V18.1.md
+
+- **Rank grid**: multiclass Brier **0.918912** vs constant base rate **0.923077** — the grid's probabilities beat guessing the base rates, by a small, honest margin.
+- **Rank x suit grid**: Brier **0.976533**, log loss **3.816656** vs base **3.951244**.
+- **Stand-EV cells** move monotonically with shoe composition as they should; the exact-composition P(next ten) behind them scored Brier 0.212406 vs 0.213365 base rate, beating base on 312/400 shoes.
+- Every cell still renders its number as text, never colour alone.
+
+Read the margin correctly: the heatmap is calibrated information about composition, not a forecast of the next card. EV/Kelly betting on top of it was **not** validated in this run (flat/ramp/half-Kelly all negative, CIs below zero) — see [[Counting Prediction Engine]] for the full read.
