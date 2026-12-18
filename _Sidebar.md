@@ -33,8 +33,8 @@
 - [Security](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security)
 
 ### Frontend + preview
-- [[Frontend Overhaul]] - call for contributors, good-first #26-#29
+- [[Frontend Overhaul]] - frontend fixes shipped - #11 and #26-#29 done
 - [Social preview PNG](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/21-sats-social-preview.png)
 - [Frontend overhaul doc](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/FRONTEND-OVERHAUL.md)
 - [Local stack / versions / platforms](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/LOCAL-STACK.md)
-- [Discussions #22](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/22)
+- [Discussions #37](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/37)
