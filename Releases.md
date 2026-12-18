@@ -38,3 +38,11 @@ Prefer GitHub Releases/tags from the canonical repo above. Verify you are on `ba
 
 ---
 *[[Home]] · [[Real Sats Runbook]] · Next: [[FAQ]]*
+
+
+## CI and release proof (2026-12-18)
+
+- CI runs the full suite on a **Python 3.12 / 3.15 matrix** plus a **docker smoke** job (build the pinned Dockerfile, run it, check `/api/health` and in-container `python3 --version`). The Dockerfile now pins **python:3.15-slim** (#18) and release.yml `python-version` is aligned to **3.15**.
+- **Release dry run** (`.github/workflows/release-dry-run.yml`, #31): mirrors release.yml artifact names/paths (`binary-*`, `extension-zip`, `merge-multiple: false`) with **upload-artifact v7 -> download-artifact v8** (#17), builds the linux binary on Python 3.15, and verifies the downloaded layout. No tag, no Release. Runs on PRs touching the release path, on main pushes touching it, and via manual dispatch.
+- Layout note: a single `binary-*` match flattens into `artifacts/`; per-artifact subdirectories appear only with multiple matches. The real release uploads three `binary-*` artifacts, so the published layout is `artifacts/binary-<os>/...` plus `artifacts/extension-zip/...`.
+- Announcement: https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/35
