@@ -5,6 +5,8 @@
 - [[Why Self Sovereign]]
 - [[Counting Prediction Engine]]
 - [[Heatmap]]
+- [[Spectator Rail]] - v19
+- [[Bitcoin and Lightning]]
 - [[Sovereign 100]]
 - [[Bitcoin Only 100]]
 - [[Rail Side]]
