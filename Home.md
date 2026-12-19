@@ -111,3 +111,17 @@ Proof: 186/186 tests pass, including the new `tests/test_frontend_issues.py`. De
 - **Dismissed false positives:** [code scanning alert 17](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security/code-scanning/17) (`server.py:106`, the single guarded `urlopen`) and [code scanning alert 8](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security/code-scanning/8) (`server.py:5266`, `Request` sent solely via `_safe_urlopen`). CodeQL does not model `_assert_public_url` as a sanitizer. No SSRF alerts remain open.
 - **Announcement:** [Discussion #42](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/42).
 - **Still open:** 7 high-severity, non-SSRF code scanning alerts on `main` remain for follow-up — see [code scanning](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security/code-scanning).
+
+
+## CodeQL zero open + v20 rehearsal kit (2026-12-19)
+
+Update to the SSRF follow-up above: the remaining alerts are now closed.
+
+- **Verified 2026-12-19 17:21 EST:** CodeQL code scanning on `main` shows **0 open alerts** (16 closed) — https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security/code-scanning?query=is%3Aopen+branch%3Amain
+- **PR #43** — remaining-7 hardening plus the v20 operator rehearsal kit.
+- **PR #44** — fixed the actual live DOM-HTML and ReDoS alerts.
+- **PR #46** (merged as `323b898`, all 14 checks passed) — TLS 1.2 floor for both Nostr relay sockets, no clear-text table private-key persistence, cookie values allowlist-validated, quote-encoded, always `HttpOnly`/`Secure`/`SameSite=Lax`.
+- **Dismissed as documented false positives:** [alert 18](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security/code-scanning/18), [alert 19](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security/code-scanning/19) (cookie/response-splitting guards), and [alert 20](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/security/code-scanning/20) (SSRF public-address guard). Justifications are recorded on each alert.
+- No sovereign uncontrolled-command-line alert was open, so no sovereign dismissal was needed.
+- **Announcement:** [Discussion #48](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/48).
+- **v20 is a simulated operator rehearsal kit** (Bitcoin Core + LND + Nostr, testnet/signet). Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) remains open: the live signet drill still gates real sats.
