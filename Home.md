@@ -128,7 +128,7 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 
 ## Local GUI build at /gui (PR #49 merged, 2026-12-19)
 
-- **Shipped:** [PR #49](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/49) merged to `main` as `570996d` — the local GUI build (`frontend/gui.html`, bundled as `web/gui.html`) is now served at `GET /gui` and `/gui.html` with the same security headers and CSP as `/`. It mirrors the existing `/api` contract; no server rewrite.
+- **Shipped:** [PR #49](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/49) merged to `main` as `570996d` — the local GUI build(`gui.html`) is now served at `GET /gui` and `/gui.html` with the same security headers and CSP as `/`. It mirrors the existing `/api` contract; no server rewrite.
 - **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) plus their own LND (direct REST verified), holding their own keys. The gate re-checks at deal time and stays locked on failure. Play sats stay free; withdrawals are never gated.
 - **Verified:** 14/14 PR checks passed; post-merge CI, CodeQL #77, and the release dry run passed on `main`; code scanning shows **0 open alerts** (16 closed).
 - **Announcement:** [Discussion #50](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/50).
