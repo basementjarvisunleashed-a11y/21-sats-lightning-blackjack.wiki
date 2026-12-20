@@ -175,3 +175,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Announcement:** [Discussion #59](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/59).
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #58 in Done (22).
 - **Only-way gate unchanged:** real sats stay gated off (D-001 default OFF); play sats are free. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays in Todo.
+
+
+## STATUS.json live on main (PR #60 merged, 2026-12-20)
+- **Shipped:** [PR #60](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/60) merged as `53f1b83` (10 checks passed) — sync docs reconciled everywhere after repo-root `STATUS.json` went live on `main` at `0f6fa3f`.
+- **Status:** state `idle`, schema `unsloth-status-file/1`, valid via `tools/unsloth_status.py validate`; the sandbox canonical file matched `main` (CRLF-normalized) — decision **NO-CHANGE**, no duplicate file created.
+- **Canonical vs mirror:** the sandbox `STATUS.json` is the canonical merge signal; the repo-root copy is the published mirror. The `0f6fa3f` direct push is recorded honestly; future STATUS changes go via PR.
+- **Website (GitHub Pages):** [Unsloth 24/7 status sync section](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#unsloth-status-sync) verified live 2026-12-20 — shows STATUS.json live since 2026-12-20, state `idle`.
+- **Announcement:** [Discussions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions) (Announcements).
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #60 in **Done** (23).
+- **Proof (from the PR):** STATUS.json validate OK; `test_unsloth_status` + `test_gui_handover_manifest` 13/13 OK; secret scan clean.
+- **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) still gates real sats; play sats are free.
