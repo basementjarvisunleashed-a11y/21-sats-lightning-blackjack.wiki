@@ -197,3 +197,12 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Announcement:** [Discussion #64](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/64)
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #62 in Done (24).
 - **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, no exceptions; exits never gated.
+
+
+## Issue #14 signet drill runbook live (PR #63 + #65 merged, 2026-12-20)
+- **Shipped:** [PR #63](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/63) merged as `55657e1` (checks 10/10 green) — exact signet drill runbook/checklist at [docs/ISSUE14-SIGNET-DRILL-RUNBOOK.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/ISSUE14-SIGNET-DRILL-RUNBOOK.md): signet only, hard abort conditions, throwaway Core + LND A/B/C, 2,100 signet-sat payments both ways, least-privilege macaroon, watchtower, kill switch, zero-drift reconciliation, SCB restore to node C, evidence template.
+- **Published everywhere:** [PR #65](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/65) merged as `1f93c63` — README, CHANGELOG, DISCUSSIONS seed, STATUS.json, website/Pages, Wiki, and board.
+- **Website (GitHub Pages):** verified live with “Issue #14 signet drill runbook — merged PR #63 (55657e1)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#issue14-signet-runbook
+- **Announcement:** [Discussion #66](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/66)
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #63 + PR #65 in Done (26); Issue #14 stays open in Todo.
+- **Honest gate:** drill not run yet, Issue #14 stays open, real sats LOCKED. Only way real sats run: dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
