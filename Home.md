@@ -133,3 +133,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Verified:** 14/14 PR checks passed; post-merge CI, CodeQL #77, and the release dry run passed on `main`; code scanning shows **0 open alerts** (16 closed).
 - **Announcement:** [Discussion #50](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/50).
 - **Still open:** issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) — the live signet drill remains the gate before real sats.
+
+
+## Everywhere audit (PR #51 merged, 2026-12-19)
+
+- **Shipped:** [PR #51](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/51) — everywhere sync: website 350/203/zero-open, v19 badges, honest gaps. Website meta/og + features heading 340 -> 350, security section zero-open + 203/203, stale v20 "remaining 7 / 196" -> zero-open / 203, /gui PR #49 section now in the repo copy, table + lobby badges v18.0 -> v19.0.
+- **Verified at audit:** CodeQL code scanning **0 open / 16 closed**; local suite **203/203 OK**; registry **350** (this supersedes the 340-feature line above); health version **19**, release **19.0.0**; only open issue at audit start was [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) (live signet drill), no open PRs.
+- **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally — no exceptions; exits are never gated. Play sats are fake; real sats remain gated until #14 and the proof cycle are done.
+- **Announcement:** [Discussion #52](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/52)
+- **Audit doc:** [docs/AUDIT-2026-12-19-EVERYWHERE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/AUDIT-2026-12-19-EVERYWHERE.md)
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #51 recorded in Done.
+- **Honest gaps (no perfect claim):** Genesis/Acer stack was down at audit (live /gui not verified until the manual stack start); #14 signet drill still open and LND unfunded at last report; history purge pending authenticated force-push (key rotated, removed from HEAD); binaries unsigned; physical iPhone/controller/Deck tap-through still owed; ruleset protect-main blocked on GitHub sudo confirmation; spectator/rail/sovereign/bitcoin-only slices remain labelled roadmap, not live.
