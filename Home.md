@@ -214,3 +214,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Current truth:** v19.0.0-beta (Spectator Rail), feature registry **350** live features (supersedes the 340 figure in the older "What is live" list above), health/schema v19.
 - **Published everywhere:** [Discussion #68](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/68) (pinned announcement), this Wiki section, repo About (350-feature registry — *Local Qwen builds it*), [profile + pins](https://github.com/basementjarvisunleashed-a11y) (21 Sats first, Jarvis Estate second), [board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (PR #67 in Done: 27), and [Pages](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) epic section — verified live 2026-12-20.
 - **Honest gate:** Issue #14 stays open, signet drill not run yet, real sats LOCKED. Play sats now; real sats gated. Your keys, your node, your arcade.
+
+
+## GUI link contrast fixed — gold anchor rule (PR #69 merged, 2026-12-20)
+
+- **Shipped:** [PR #69](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/69) merged to `main` as `7b9570e`, all **10 checks passed** — the GUI's only stylesheet now styles anchors.
+- **The failure:** local Qwen's live-rendering proof found links inherited the browser default `#0000ee` (visited `#551a8b`) on the near-black casino felt — **≈1.5:1 contrast**. Exit/overlay links ("Back to home", "Signet guide", "Responsible play", "View source (AGPL)") were effectively invisible. A responsible-play exit you can't see isn't an exit.
+- **The fix:** 4 lines of CSS — gold anchors (`#ffd75e`, visited `#f2c94c`), hover/focus inverts to ink-on-gold. Gold on felt **5.97–9.14:1 (WCAG AA)**, visited **5.09–7.80:1 (AA)**, hover/focus **10.33–15.84:1 (AAA)**. Regression test `tests/unit/test_gui_link_contrast.py` pins the gold rule and bans default-blue anchors.
+- **Announcement:** [Discussion #70](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/70) (Announcements; accessibility / frontend / responsible-play).
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #69 in **Done (28)**; Todo stays #14 only.
+- **Honest gaps:** post-fix live re-measure not run (ratios computed, not re-measured in-browser); full local suite not run — CI's 10 green checks are the proof. Next live GUI render should re-measure.
+- **Honest gate:** real sats stay **LOCKED**; exits (self-exclusion, limits, responsible play) are never gated — and now never invisible. Play sats now; real sats gated. Local Qwen builds it.
