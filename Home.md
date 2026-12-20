@@ -166,3 +166,12 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Announcement:** [Discussion #57](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/57)
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #56 in Done.
 - **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally — absolutely no exceptions; exits never gated. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) (live signet drill) still gates real sats.
+
+## Unsloth 24/7 status sync — Jarvis fetches the profile (PR #58 merged, 2026-12-19)
+- **Shipped:** [PR #58](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/58) merged into `main` (`eca9b46`); checks passed.
+- **Profile:** `STATUS.json` is the single machine-readable profile (schema `hgx.unsloth-status/v1`) Jarvis fetches to know what is live, what is gated, and what needs a human decision.
+- **Decision gates:** [docs/OPERATOR_DECISIONS.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/OPERATOR_DECISIONS.md) — D-001 mainnet real-sats enablement (default OFF), D-002 live table limits, D-003 model licence/weights release, D-004 hosting + domain, D-005 Unsloth training data consent, D-006 payout/treasury keys.
+- **Website (GitHub Pages):** [Unsloth 24/7 status sync section](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) — verified live 2026-12-19.
+- **Announcement:** [Discussion #59](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/59).
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #58 in Done (22).
+- **Only-way gate unchanged:** real sats stay gated off (D-001 default OFF); play sats are free. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays in Todo.
