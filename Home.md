@@ -186,3 +186,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #60 in **Done** (23).
 - **Proof (from the PR):** STATUS.json validate OK; `test_unsloth_status` + `test_gui_handover_manifest` 13/13 OK; secret scan clean.
 - **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) still gates real sats; play sats are free.
+
+
+## Full house audit MEDIUM/LOW findings fixed (PR #62 merged, 2026-12-20)
+- **Shipped:** [PR #62](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/62) merged to `main` as `f07ee11`; 10 checks passed.
+- **Audit:** Unsloth full house audit `ready_for_handover` 2026-12-20T16:36:29Z, verified by Jarvis Acer fetch. **HIGH: none.**
+- **Fixed:** M2 website `/gui` link (nav + hero + section); M1 Windows test teardown flake (`ignore_cleanup_errors`); L1 tablist arrow keys / roving tabindex; L2 table code in `sessionStorage` + URL strip; L3 offline copy; L5 `aria-keyshortcuts`. M3 mirror drift noted — repo `gui.html` is the source of truth.
+- **Proof (from the PR):** 219/219 tests locally.
+- **Website (GitHub Pages):** verified live with “Full house audit — 2026-12-20”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/
+- **Announcement:** [Discussion #64](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/64)
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #62 in Done (24).
+- **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, no exceptions; exits never gated.
