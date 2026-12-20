@@ -237,3 +237,12 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (Done)
 - **Honest gap:** Playwright browser deal screenshots not captured (live table phase done) — HTTP proof + green CI are the evidence.
 - **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits are never gated.
+
+
+## Mirror cleanup — single source of truth for gui.html (PR #73 + #74 merged, 2026-12-20)
+- **Shipped:** [PR #73](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/73) merged `5795a08`, checks 10/10 green — pass 2 of the local-Qwen queue. The stale sandbox mirror `21-sats-gui/gui.html` (44,775 B, Dec 19, pre-dating the contrast + betting-lockdown fixes) is deleted; repo `gui.html` is the single source of truth and the handshake + status-sync docs fetch only that copy. Historical CHANGELOG mirror line kept. Docs-only, no code change.
+- **Published everywhere in-repo:** [PR #74](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/74) merged `ec60b48` — CHANGELOG, DISCUSSIONS seed, README ship chain/main head, website #mirror-cleanup section.
+- **Announcement:** [Discussion #75](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/75) (Announcements; documentation / frontend).
+- **Website (GitHub Pages):** live with “Mirror cleanup — single source of truth”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#mirror-cleanup
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (PR #73 + #74 in Done).
+- **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. Issue #14 signet drill still not run.
