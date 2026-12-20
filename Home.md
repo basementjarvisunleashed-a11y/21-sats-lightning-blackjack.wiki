@@ -267,3 +267,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #81 + #82 in Done (35), description/README/status updated.
 - **Honest gates:** Genesis stack down (Docker/Tor, onion unreachable, table proven natively); signet live drill not run, Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) open, no mainnet.
 - **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
+
+
+## Signet drill readiness (PR #84 + #85 merged, 2026-12-20)
+- **Shipped:** [PR #84](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/84) merged as `331f88a`, checks 10/10 green — Pass 4 live on the Acer: Tor 9050 up, Bitcoin Core v31 signet Tor-only (`chain: signet`, 10 peers all via Tor, headers pre-sync, ~79% IBD), LND 0.21.8-beta a/b/c staged, not started, no funding, 2 deviations recorded.
+- **Published everywhere in-repo:** [PR #85](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/85) merged — README, CHANGELOG, STATUS, DISCUSSIONS seed, docs index/checklist, and the website signet section.
+- **Runbook fixed:** `listen=1`, `onlynet=onion`, ZMQ moved off the Core onion bind 38334 to 38336/38337 (deviation 1 resolved); orphan 38334 listener to verify before Phase 2. Docs: [docs/SIGNET-DRILL-PREFLIGHT-2026-12-20.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/SIGNET-DRILL-PREFLIGHT-2026-12-20.md), [docs/ISSUE14-SIGNET-DRILL-RUNBOOK.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/ISSUE14-SIGNET-DRILL-RUNBOOK.md).
+- **Announcement:** [Discussion #86](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/86)
+- **Website (GitHub Pages):** verified live with “Signet drill readiness — PR #84 merged”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#signet-tor-ready
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #84 + #85 in Done; Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays in Todo.
+- **Honest gates:** signet IBD not complete (~79%), LND staged not started, live drill not run yet — Issue #14 stays open until IBD completes and the drill passes.
+- **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, no exceptions. Play sats are free; exits are never gated.
