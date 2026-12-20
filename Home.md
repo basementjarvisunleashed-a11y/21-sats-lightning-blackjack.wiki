@@ -206,3 +206,11 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Announcement:** [Discussion #66](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/66)
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #63 + PR #65 in Done (26); Issue #14 stays open in Todo.
 - **Honest gate:** drill not run yet, Issue #14 stays open, real sats LOCKED. Only way real sats run: dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
+
+
+## Epic Dec 20 update — local Qwen/Unsloth buildout (PR #67 merged, 2026-12-20)
+- **Shipped:** [PR #67](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/67) merged to `main` as `1599398`, 10 checks passed — *docs: epic Dec 20 update — local Qwen4/Unsloth buildout, current truth everywhere.*
+- **Local model pipeline:** serving Qwen4-35B-A3B-GGUF (Q4_K_M) via `llama-server` on `:8080`, OpenAI-compatible `/v1`; fine-tuning with Unsloth QLoRA on Qwen3.5-4B, `train_local_llm.py` CPU-safe and dry-run by default. Jarvis (cloud) plans/audits/gates, Qwen (local) drafts, branch + PR + human review before anything lands — no unattended merges.
+- **Current truth:** v19.0.0-beta (Spectator Rail), feature registry **350** live features (supersedes the 340 figure in the older "What is live" list above), health/schema v19.
+- **Published everywhere:** [Discussion #68](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/68) (pinned announcement), this Wiki section, repo About (350-feature registry — *Local Qwen builds it*), [profile + pins](https://github.com/basementjarvisunleashed-a11y) (21 Sats first, Jarvis Estate second), [board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (PR #67 in Done: 27), and [Pages](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) epic section — verified live 2026-12-20.
+- **Honest gate:** Issue #14 stays open, signet drill not run yet, real sats LOCKED. Play sats now; real sats gated. Your keys, your node, your arcade.
