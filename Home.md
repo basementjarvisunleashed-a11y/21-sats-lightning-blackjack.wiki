@@ -256,3 +256,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Honest gate:** Pass 4 was signet preflight blockers only — the drill was not run, Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open, no mainnet, and real sats stay **LOCKED**. The only way real sats run is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits are never gated.
 
 - **Announcement:** [Discussion #80](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/80) (Announcements; documentation / frontend).
+
+
+## STATUS idle — Pass 5 complete (PR #81 + #82 merged, 2026-12-20)
+- **Shipped:** [PR #81](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/81) merged `3075c9f`, checks **10/10** green — `STATUS.json` flipped `ready_for_handover` -> `idle`; the local-Qwen queue is idle after Pass 5 frontend polish ([PR #78](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/78), `ca448d3`).
+- **Published everywhere in-repo:** [PR #82](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/82) merged `3e1c2c7`, checks **10/10** — CHANGELOG entry, DISCUSSIONS seed, README head/ship-chain, website `#status-idle-pass5` section.
+- **Proof:** suite **269 passed** on the Acer; Playwright escrow **142 exact, 0 console errors**.
+- **Announcement:** [Discussion #83](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/83) (Announcements, documentation/frontend).
+- **Website (GitHub Pages):** verified live with “STATUS idle — Pass 5 complete” (deployed 5:34 PM EST): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#status-idle-pass5
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #81 + #82 in Done (35), description/README/status updated.
+- **Honest gates:** Genesis stack down (Docker/Tor, onion unreachable, table proven natively); signet live drill not run, Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) open, no mainnet.
+- **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
