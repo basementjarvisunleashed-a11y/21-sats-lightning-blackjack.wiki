@@ -144,3 +144,15 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Audit doc:** [docs/AUDIT-2026-12-19-EVERYWHERE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/AUDIT-2026-12-19-EVERYWHERE.md)
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #51 recorded in Done.
 - **Honest gaps (no perfect claim):** Genesis/Acer stack was down at audit (live /gui not verified until the manual stack start); #14 signet drill still open and LND unfunded at last report; history purge pending authenticated force-push (key rotated, removed from HEAD); binaries unsigned; physical iPhone/controller/Deck tap-through still owed; ruleset protect-main blocked on GitHub sudo confirmation; spectator/rail/sovereign/bitcoin-only slices remain labelled roadmap, not live.
+
+
+## /gui Wallet tab + responsible play (PR #53 merged, 2026-12-19)
+
+- **Shipped:** [PR #53](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/53) (merged as `0213e1b`, 10 checks passed) adds a fourth `/gui` tab — **Wallet** — beside Play, Spectator rail, and Registry. It closes [#27](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/27) (aria-live announcements).
+- **Wallet:** faucet (`POST /api/faucet`, free play sats, honest *not available on this server* fallback), ledger (`GET /api/history`, last 30 entries), and withdraw (`POST /api/withdraw`, bolt11 invoice + confirm step). **Exits are never gated** — no playthrough, wagering requirement, or lock-in; a server refusal is shown verbatim.
+- **Deposits stay locked** behind an honest gate — no deposit address is shown while real sats are gated. Real sats remain gated (`real_sats_allowed: false`); demo mode stays labelled as demo and game truth stays server-side.
+- **Responsible play:** footer panel with Canada / US / worldwide helplines, a crisis line, and protections in force (19+, per-account loss limit, self-exclusion, session reminders, reality checks), plus links to `/blackjack`, `/blackjack/solo`, `/blackjack/lobby`, and `/blackjack/offline`. See [[Responsible Play]].
+- **Accessibility:** skip link, high-contrast mode, `forced-colors` support, `theme-color` `#082744`, polite live region for results and balance, keyboard play (**h** hit · **s** stand · **d** double · **p** split), and reduced-motion respect.
+- **Verified (from the PR):** local suite **205/205**, `/gui` smoke **200**, health **v19**. This section does not claim a live deployment.
+- **Announcement:** [Discussion #54](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/54).
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #53 and #27 in Done; [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) (v20 sovereign operator) stays open in Todo.
