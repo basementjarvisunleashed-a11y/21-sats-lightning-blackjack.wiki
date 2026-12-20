@@ -156,3 +156,13 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Verified (from the PR):** local suite **205/205**, `/gui` smoke **200**, health **v19**. This section does not claim a live deployment.
 - **Announcement:** [Discussion #54](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/54).
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #53 and #27 in Done; [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) (v20 sovereign operator) stays open in Todo.
+
+
+## Unsloth GUI handshake — standing protocol (PR #56 merged, 2026-12-19)
+
+- **Shipped:** [PR #56](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/56) — the local LLM makes the GUI; Jarvis does the handshake, every time.
+- **Protocol:** fetch from the Acer Unsloth sandbox, verify against `main` (no merge if not newer — no regressions), fix integration bugs, PR + merge after all checks, publish website/GitHub/Discussions/Wiki/board, deploy Genesis, report proof + honest gaps. Full text: [docs/UNSLOTH-GUI-HANDSHAKE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/UNSLOTH-GUI-HANDSHAKE.md)
+- **Website (GitHub Pages):** [Unsloth GUI handshake section](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#unsloth-gui-handshake) — verified live 2026-12-19.
+- **Announcement:** [Discussion #57](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/57)
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #56 in Done.
+- **Only-way gate unchanged:** real sats run only when the dealer runs their own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally — absolutely no exceptions; exits never gated. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) (live signet drill) still gates real sats.
