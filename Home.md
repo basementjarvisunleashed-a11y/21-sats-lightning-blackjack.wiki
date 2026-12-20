@@ -225,3 +225,15 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #69 in **Done (28)**; Todo stays #14 only.
 - **Honest gaps:** post-fix live re-measure not run (ratios computed, not re-measured in-browser); full local suite not run — CI's 10 green checks are the proof. Next live GUI render should re-measure.
 - **Honest gate:** real sats stay **LOCKED**; exits (self-exclusion, limits, responsible play) are never gated — and now never invisible. Play sats now; real sats gated. Local Qwen builds it.
+
+
+## Betting lockdown — integer side stakes, exact escrow/RTP (PR #71 merged, 2026-12-20)
+- **Shipped:** [PR #71](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/71) merged to `main` as `e62bfb6`, all **10 checks passed** — betting lockdown pass by local Qwen4-35B-A3B in Unsloth, fetched read-only from the Acer sandbox and hash-verified by Jarvis.
+- **The critical bug:** `gui.html` sent `side_pairs`/`side_21_3` as JSON booleans; the server's `_validate_side` rejects all bools, so side-bet deals failed.
+- **The fix:** integer side stakes **21–2,100 sats** (`sideStake`), main bet clamped to the table tier **21–21,000**, exact escrow preview (3:2 floored, server profit = `bet*3//2`) updating immediately on chip/toggle, paytables on the toggles with exact 6-deck RTP labelled (**Perfect Pairs 93.89% / 21+3 95.38%**), demo side-bet settlement parity, balance delta, guest session summary.
+- **Proof:** live HTTP on Acer — deal with sides ON **200**, escrow ledger **-100/-21/-21 = 142** exact and hash-chained, bool / 2101 / bet-5 honest **400**s, withdrawals not gated, `real_sats_allowed: false`; new tests **24/24**, full suite **244/244** locally; GUI loads with zero console errors.
+- **Announcement:** [Discussion #72](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/72)
+- **Website (GitHub Pages):** live with “Betting lockdown — side-bet bug fixed, exact escrow + RTP”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (Done)
+- **Honest gap:** Playwright browser deal screenshots not captured (live table phase done) — HTTP proof + green CI are the evidence.
+- **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits are never gated.
