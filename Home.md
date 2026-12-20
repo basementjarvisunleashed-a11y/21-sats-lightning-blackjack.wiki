@@ -254,3 +254,5 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Website (GitHub Pages):** live with “Frontend polish — Deal dead-end fixed”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#frontend-polish (deployed 2026-12-20 5:23 PM EST).
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #78 and PR #79 in **Done** (33).
 - **Honest gate:** Pass 4 was signet preflight blockers only — the drill was not run, Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open, no mainnet, and real sats stay **LOCKED**. The only way real sats run is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits are never gated.
+
+- **Announcement:** [Discussion #80](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/80) (Announcements; documentation / frontend).
