@@ -246,3 +246,11 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Website (GitHub Pages):** live with “Mirror cleanup — single source of truth”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#mirror-cleanup
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (PR #73 + #74 in Done).
 - **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. Issue #14 signet drill still not run.
+
+
+## Frontend polish — Deal dead-end fixed (PR #78 + #79 merged, 2026-12-20)
+- **Shipped:** [PR #78](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/78) merged `ca448d3` — Pass 5 frontend polish: Deal dead-end fix, with contrast/keyboard/empty-state evidence; **269 tests**.
+- **Published everywhere in-repo:** [PR #79](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/79) merged `0437b96`, checks **10/10** — README ship chain/main head, CHANGELOG, DISCUSSIONS seed, website `#frontend-polish` section, GUI handover Pass 3–5 + queue, and STATUS idle. Pass 3 recorded the Genesis table proof; Pass 4 recorded signet preflight blockers.
+- **Website (GitHub Pages):** live with “Frontend polish — Deal dead-end fixed”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#frontend-polish (deployed 2026-12-20 5:23 PM EST).
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #78 and PR #79 in **Done** (33).
+- **Honest gate:** Pass 4 was signet preflight blockers only — the drill was not run, Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open, no mainnet, and real sats stay **LOCKED**. The only way real sats run is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits are never gated.
