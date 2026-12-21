@@ -372,3 +372,16 @@ The HgX order is now heavily documented everywhere. [PR #114](https://github.com
 - **Website (GitHub Pages):** verified live with the expanded handshake section (PR #114 merged `9bbdbf4`, checks 10/10): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#seamless-handshake-v2
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #114 + #118 in Done (55), description/README/status updated.
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions. Play sats fake, exits never gated. Docs-only: no code, no real-sats path opened.
+
+
+## v20 Qwen training spec — opt-in local training (PR #121 merged, 2026-12-21)
+Your node teaches your model, locally. [PR #121](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/121) merged to `main` as `02a23f4` (10 checks) adds the v20 Qwen training spec: an opt-in, local-only training loop for the packaged Qwen4 9B, fed by your own Bitcoin node, LND, and gameplay.
+- **Honest status: spec / roadmap only — not built.** Nothing trains, fine-tunes, collects, or uploads anything today; no training code, dataset, or adapter ships in the repo. Current truth stays v19.0.0-beta Spectator Rail, v18.0.0 latest final, registry 350, real sats **LOCKED**.
+- **Consent first:** collection off by default, per category (Gameplay / Node / Lightning / Chat-Nostr / Spectator), granular, timestamped, revocable — revoking stops collection and offers one-click deletion.
+- **Never collected, under any consent:** seeds, private keys, macaroons, passwords, raw invoices/preimages, channel backups, or other people's private data; redaction refuses secret-shaped strings before anything is written.
+- **Exact math stays exact:** training improves explanation, coaching, narration, and operator assistance; it never replaces the deterministic counting/EV/heatmap engine and is never on the money path. Eval gate (holdout shoes, calibration, backtest, safety) before any adapter activates.
+- **Full spec:** [docs/V20-QWEN-TRAINING-SPEC.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/V20-QWEN-TRAINING-SPEC.md)
+- **Announcement:** [Discussion #124](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/124)
+- **Website (GitHub Pages):** verified live with “v20 Qwen training — train your model on your node, LND, and real-sats play (spec)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#v20-qwen-training
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits never gated. Audit gate + Issue #14 gate any build.
