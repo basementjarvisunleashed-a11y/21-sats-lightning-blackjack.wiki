@@ -414,3 +414,12 @@ Asking for help no longer blanks the sidebar. [PR #116](https://github.com/basem
 - **Website (GitHub Pages):** https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/ — GUI accessibility section for PR #116.
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** both fixes are copy/behavior-only in the client; no betting math, no server, no gates touched. Real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally. Play sats now; exits never gated.
+
+
+## STATUS idle sync — PR #131 + #132 merged (2026-12-21)
+Local Qwen is caught up and idle. [PR #131](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/131) merged `66f13e8`, checks 10/10: main synced through `7825de2` (PR #130), morning merges acknowledged (#105/#106, #110/#112, #114/#118, #116, #117, #121, #125/#126/#128, #130), handshake v2 understood (both `STATUS.json` identical mirror, checkpoint working every 2h, branch+PR only). Nothing new to push — stale `fix/link-contrast` branch not pushed, anchor contrast fix already in via #116. Awaiting next paste; v20 = spec only, audit gate first.
+- **Published everywhere in-repo:** [PR #132](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/132) merged `d4f63ce` (README, website, `DISCUSSIONS.md` seed, status page).
+- **Announcement:** [Discussion #133](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/133)
+- **Website (GitHub Pages):** verified live with “STATUS idle sync — PR #131 merged”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (Done)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally only, exits never gated. No seeds/passwords/mainnet/secrets.
