@@ -320,3 +320,12 @@ One loop, one check. [PR #98](https://github.com/basementjarvisunleashed-a11y/21
 - **Website (GitHub Pages):** verified live with “Seamless pipeline — laptop to GitHub to website to Genesis”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#seamless-pipeline
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open.
+
+
+## STATUS idle ack — PR #101 + #103 merged (2026-12-20)
+Local Qwen is idle and in sync. [PR #101](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/101) (merged `9377463`, checks 10/10) reconciled the STATUS idle ack from conflicted PR #96 onto main `07c86a0`; #96 closed superseded, no content lost. Signet evidence preserved: Core SYNCED 336,099/336,099, `initialblockdownload=false`; LND A/B operator-only, not started.
+- **Published everywhere in-repo:** [PR #103](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/103) (merged `3f1ad38`) — README head + ship chain, CHANGELOG, DISCUSSIONS seed, website `#status-idle-ack` section.
+- **Announcement:** [Discussion #104](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/104)
+- **Website (GitHub Pages):** verified live with “STATUS idle ack — PR #101 merged (reconciles #96)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#status-idle-ack
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #101 + PR #103 in Done (Done 47 · Todo 1 = Issue #14 · In Progress 0).
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, no exceptions. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open until live drill proof. Play sats fake, exits never gated.
