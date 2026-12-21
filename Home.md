@@ -300,3 +300,12 @@ Signet Phase 2 is synced and published. PR #91 (`d70cd3f`, checks 10/10 green) r
 Published to Discussions (announcement #94), Wiki Home (this section), the Projects board (Done), and GitHub Pages: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#signet-synced
 
 Real sats LOCKED: only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
+
+
+## HgX keyboard handover — PR #95 + #97 merged (2026-12-20)
+
+The operator step is staged verbatim. [PR #95](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/95) merged `8cefe75`, checks 10/10 green (PR #93 same evidence, closed unmerged — branch predated #91/#92). Sec 8 of `docs/SIGNET-DRILL-EVIDENCE-2026-12-21.md`: start LND A/B on signet (loopback REST 8080/8081, `--noseedbackup` — never pass `--noseedbackup` to `lncli create`), `lncli create` with operator-typed seed/password only (never pasted, never in GitHub), then `getinfo` + `tb1`/`lntbs` gates. Sec 8.4/9: faucet plan — target ≥300k sats to node A, record txid + amount on [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14); never substitute mainnet/testnet3/Mutinynet. Stale STATUS gaps corrected (signet Core SYNCED, #91).
+
+Published everywhere: [PR #97](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/97) in-repo publish merged `d606b03` (checks 10/10) — README, CHANGELOG, DISCUSSIONS seed, docs index/current truth, website `#signet-handover`, STATUS pointer 93→95; [Discussion #99](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/99); Wiki Home (this section); [board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) Done 43, #14 Todo; [Pages live](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#signet-handover).
+
+Honest gate: no LND started, no seeds/passwords, no mainnet, no funding. Real sats **LOCKED**; Issue #14 open. Next: HgX keyboard — LND A/B create + getinfo/tb1 gates, faucet ≥300k sats, record txid + amount on #14.
