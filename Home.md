@@ -278,3 +278,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #84 + #85 in Done; Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays in Todo.
 - **Honest gates:** signet IBD not complete (~79%), LND staged not started, live drill not run yet — Issue #14 stays open until IBD completes and the drill passes.
 - **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, no exceptions. Play sats are free; exits are never gated.
+
+
+## Signet Phase 2 watch (PR #87 + #88 merged, 2026-12-20)
+- **Shipped:** [PR #87](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/87) (`cb4892e`, checks 10/10 green) — Pass 4 Phase 2 watch fetched read-only from the Acer Unsloth sandbox, SHA-256 verified identical; `STATUS.json` validates OK, state **blocked**.
+- **Published everywhere in-repo:** [PR #88](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/88) (`4c58c1e`, 14 files).
+- **Verdict: NOT synced yet** — Core signet IBD at **219,030/336,092 blocks (19.0%) @ 2026-12-21T00:11:11Z**, ~3,288 blocks/min Tor-only, ETA ~00:47 UTC ±10; 10/10 peers onion via Tor. Deviation 2 closed: 38334 is Core's own onion bind port, not an orphan.
+- **Announcement:** [Discussion #89](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/89)
+- **Website (GitHub Pages):** verified live with “Signet Phase 2 watch — PR #87 merged”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#signet-phase2-watch
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #87 + #88 in Done.
+- **Honest gates:** LND A/B/C commands prepared for the operator only; no seeds/passwords created, no mainnet, no funding. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open until IBD=false, blocks==headers, and the live drill evidence lands.
+- **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
