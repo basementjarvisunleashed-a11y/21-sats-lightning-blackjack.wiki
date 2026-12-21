@@ -318,5 +318,5 @@ One loop, one check. [PR #98](https://github.com/basementjarvisunleashed-a11y/21
 - **Doc:** [docs/SEAMLESS-PIPELINE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/SEAMLESS-PIPELINE.md)
 - **Announcement:** [Discussion #102](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/102)
 - **Website (GitHub Pages):** verified live with “Seamless pipeline — laptop to GitHub to website to Genesis”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#seamless-pipeline
-- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/1)
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open.
