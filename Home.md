@@ -362,3 +362,13 @@ The insane version-20 roadmap is in writing. [PR #117](https://github.com/baseme
 - **Announcement:** [Discussion #120](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/120)
 - **Website (GitHub Pages):** verified live with “v20 INSANE — packaged local Qwen4 9B + 100 AI features (roadmap)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#v20-insane
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+
+
+## Seamless handshake heavy docs — PR #114 + #118 merged (2026-12-21)
+The HgX order is now heavily documented everywhere. [PR #114](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/114) merged (`9bbdbf4`, checks 10/10, docs-only +341/−3 across 10 files): local Qwen builds 24/7 on the dealer laptop, Jarvis polls STATUS + open PRs, merges only green PRs, publishes GitHub/Discussions/Wiki/board/website, deploys Genesis hash-verified, reports proof plus honest gaps; HgX intervenes only for the GitHub approval card, blocked/mainnet/funding decisions, or a key at his keyboard.
+- **Full v2 reference:** [docs/SEAMLESS-PIPELINE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/SEAMLESS-PIPELINE.md) — the failures that forced it, architecture, STATUS contract, decision table, CLI, publish checklist, failure modes, security, proof history, runbook. Plus README handshake section, Unsloth handshake/status-sync addenda, CHANGELOG, DISCUSSIONS seed, Muse instructions, MUSE-HANDOVER, docs index.
+- **Published everywhere in-repo:** [PR #118](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/118) merged (`d746f2b`, checks 10/10) — README ship chain, CHANGELOG merged line, website anchor.
+- **Announcement:** [Discussion #123](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/123)
+- **Website (GitHub Pages):** verified live with the expanded handshake section (PR #114 merged `9bbdbf4`, checks 10/10): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#seamless-handshake-v2
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #114 + #118 in Done (55), description/README/status updated.
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions. Play sats fake, exits never gated. Docs-only: no code, no real-sats path opened.
