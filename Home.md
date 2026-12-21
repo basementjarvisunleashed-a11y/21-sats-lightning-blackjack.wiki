@@ -435,3 +435,16 @@ The full version memory is now canonical. [PR #134](https://github.com/basementj
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Next:** v20/v21 work — provably-fair commit-reveal + replay hardening.
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; play sats now.
+
+
+## Problems v1-20 audit — PR #137 + #138 merged (2026-12-21)
+Every version v1→v20 audited honestly. [PR #137](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/137) merged (`19a03e9`, checks 14/14); [PR #138](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/138) published it in-repo (`5da9570`, checks 10/10).
+- **Fixed MED:** cashu withdraw was gated by `ALLOW_REAL_SATS`, violating "exits never gated" — gate removed; all four withdraw paths re-checked clean.
+- **Fixed LOW:** stale VERSIONS.md v11 row ("pending push") linked to commit `16ba6d9` + zip.
+- **Proof:** full suite **286 passed, 0 failed**; honest-reject withdraw smoke (invalid invoice → 400, never fakes success).
+- **Reported only:** MED honest-count drift between feature-registry headers and row tags; LOW website "Registry 340" ×3 vs README 350; INFO LND A/B signet drill operator-only, no local git tags.
+- **Canonical audit:** [docs/PROBLEMS-V1-20-AUDIT.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/PROBLEMS-V1-20-AUDIT.md)
+- **Announcement:** [Discussion #139](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/139)
+- **Website (GitHub Pages):** verified live with "Problems v1→v20 audit — PR #137 merged": https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#problems-v1-20-audit-pr137
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits never gated. No seeds/passwords, no mainnet.
