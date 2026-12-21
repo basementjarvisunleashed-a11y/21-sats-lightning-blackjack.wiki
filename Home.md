@@ -289,3 +289,14 @@ Update to the SSRF follow-up above: the remaining alerts are now closed.
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #87 + #88 in Done.
 - **Honest gates:** LND A/B/C commands prepared for the operator only; no seeds/passwords created, no mainnet, no funding. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open until IBD=false, blocks==headers, and the live drill evidence lands.
 - **Honest gate:** real sats stay **LOCKED** — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
+
+
+## Signet Core SYNCED — PR #91 + #92 merged (2026-12-21)
+
+Signet Phase 2 is synced and published. PR #91 (`d70cd3f`, checks 10/10 green) reconciles #90 onto current main: Core signet IBD is **COMPLETE @ 2026-12-21T01:25:20Z — blocks=336,099=headers, `initialblockdownload=false`, `verificationprogress=1.0`**, uptime 2h27m, 10/10 onion peers via Tor. PR #92 (`02871d1`, checks 10/10) publishes it everywhere in-repo (6 files).
+
+**Verdict: SYNCED** — IBD watch 97.68% (`01:10:39Z`) -> 98.95% (`01:20:10Z`) -> 100% (`01:25:20Z`). LND A/B pre-flight is verified (not started): lnd/lncli v0.21.8-beta, lnd-a/lnd-b configs staged, ports free, no LND running, no seeds/passwords created, no mainnet, no funding. Operator action next (HgX keyboard only): doc sec 4 lnd start + lncli create, seed/password typed at prompt only. Issue #14 stays open until live drill proof lands.
+
+Published to Discussions (announcement #94), Wiki Home (this section), the Projects board (Done), and GitHub Pages: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#signet-synced
+
+Real sats LOCKED: only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated.
