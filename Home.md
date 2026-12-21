@@ -309,3 +309,14 @@ The operator step is staged verbatim. [PR #95](https://github.com/basementjarvis
 Published everywhere: [PR #97](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/97) in-repo publish merged `d606b03` (checks 10/10) — README, CHANGELOG, DISCUSSIONS seed, docs index/current truth, website `#signet-handover`, STATUS pointer 93→95; [Discussion #99](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/99); Wiki Home (this section); [board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) Done 43, #14 Todo; [Pages live](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#signet-handover).
 
 Honest gate: no LND started, no seeds/passwords, no mainnet, no funding. Real sats **LOCKED**; Issue #14 open. Next: HgX keyboard — LND A/B create + getinfo/tb1 gates, faucet ≥300k sats, record txid + amount on #14.
+
+
+## Seamless pipeline — PR #98 + #100 merged (2026-12-20)
+
+One loop, one check. [PR #98](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/98) merged and [PR #100](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/100) published it in-repo (`07c86a0`, README head `b8b7504`, ship chain #96/#97/#98). Local Qwen builds on the laptop 24/7 and maintains `STATUS.json`; Jarvis polls every 15 minutes (silent on no-change), verifies hash vs main, merges only green PRs, publishes Discussions/Wiki/board/website, deploys Genesis hash-verified, and reports proof plus honest gaps. `tools/seamless_pipeline.py` covers laptop, GitHub, website anchor/law/footer, Genesis hash, and secret scan in one command, and generates the publish checklist so no surface is hand-copied or forgotten. Main moved under a branch? Reconcile onto current main, never force-push.
+
+- **Doc:** [docs/SEAMLESS-PIPELINE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/SEAMLESS-PIPELINE.md)
+- **Announcement:** [Discussion #102](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/102)
+- **Website (GitHub Pages):** verified live with “Seamless pipeline — laptop to GitHub to website to Genesis”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#seamless-pipeline
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/1)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. Issue [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) stays open.
