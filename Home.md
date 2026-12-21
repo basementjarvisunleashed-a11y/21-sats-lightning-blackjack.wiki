@@ -423,3 +423,15 @@ Local Qwen is caught up and idle. [PR #131](https://github.com/basementjarvisunl
 - **Website (GitHub Pages):** verified live with “STATUS idle sync — PR #131 merged”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (Done)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally only, exits never gated. No seeds/passwords/mainnet/secrets.
+
+
+## Versions 1-20 memory + architecture — PR #134 + #135 merged (2026-12-21)
+The full version memory is now canonical. [PR #134](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/134) (docs: versions 1-20 memory + platform architecture map) merged — docs only, no runtime change.
+- **Canonical memory:** [docs/VERSIONS-1-20-MEMORY-ARCHITECTURE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/VERSIONS-1-20-MEMORY-ARCHITECTURE.md) — v1→v20 changelog memory (v1 single-file … v19 spectator rail, v20 scaffold), 4-layer platform map (Client / Edge / Services / Data), feature→version matrix, invariants (Bitcoin-only, non-custodial, play sats now / real sats gated), next-100 queue, operator runbook.
+- **Also linked from:** [docs/ARCHITECTURE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/ARCHITECTURE.md) and [docs/ROADMAP.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/ROADMAP.md) (v20/v21 rows + memory-doc pointer).
+- **Published everywhere in-repo:** [PR #135](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/135) — README / STATUS / CHANGELOG / DISCUSSIONS / WIKI seed / docs indexes / Pages.
+- **Announcement:** [Discussion #136](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/136)
+- **Website (GitHub Pages):** verified live with “Versions 1→20 memory + architecture — PR #134 merged”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Next:** v20/v21 work — provably-fair commit-reveal + replay hardening.
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; play sats now.
