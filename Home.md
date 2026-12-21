@@ -448,3 +448,14 @@ Every version v1→v20 audited honestly. [PR #137](https://github.com/basementja
 - **Website (GitHub Pages):** verified live with "Problems v1→v20 audit — PR #137 merged": https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#problems-v1-20-audit-pr137
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits never gated. No seeds/passwords, no mainnet.
+
+## Coverage audit + honest-count recount — PR #140 + #141 + #142 merged (2026-12-21)
+Coverage proven, counts honest. [PR #140](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/140) (local Qwen/Unsloth coverage audit, `7c7a6d9`, checks 10/10) and [PR #141](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/141) (honest-count recount + website Registry 350 + row-vs-header guard, `53c2864`, checks 10/10) are merged; [PR #142](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/142) (`e7536d9`, checks 10/10) published both in-repo (README ship chain, CHANGELOG, DISCUSSIONS seed, website section).
+- **Coverage audit (#140):** every local Qwen/Unsloth pass audited against README, docs, DISCUSSIONS and the website — the website already covered all of them; stale README table, DISCUSSIONS seed, docs index and website section fixed.
+- **Honest-count recount (#141):** all four 100-feature sets recounted against code — bitcoin17 **79/21**, sovereign **79/21**, rail16 **35/65**, spectator19 **84/16**. Doc rows regenerated (rail was 90/10, bitcoin-only was 85/15, sovereign duplicated sov17 and was missing sov19).
+- **Registry 350:** website Registry corrected 340 → **350** for current state (historical mentions kept; this supersedes the 340-feature mention earlier on this page).
+- **Proof:** new `tests/test_honest_counts.py` row-vs-header guard; local honest-count test OK, unittest **261 OK**.
+- **Announcement:** [Discussion #143](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/143) (pinned, Announcements).
+- **Website (GitHub Pages):** verified live with "Coverage audit + honest-count recount — PR #140 + #141 merged": https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#coverage-honest-count-pr140-141
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified); exits never gated. No seeds/passwords, no mainnet funds.
