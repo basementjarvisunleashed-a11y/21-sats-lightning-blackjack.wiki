@@ -401,3 +401,16 @@ A smaller Qwen, narrating exact math — later. [PR #125](https://github.com/bas
 - **Website (GitHub Pages):** verified live with “Roadmap — Qwen4 9B counting-engine runtime (not live)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#qwen9b-counting-engine
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified).
+
+
+## GUI accessibility — strategy-hint sidebar fix (PR #116 merged, 2026-12-21)
+
+Asking for help no longer blanks the sidebar. [PR #116](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/116) (merge commit `435a689`, checks 10/10 green, branch `gui-accessibility-audit-2026-12-21`) fixes the GUI accessibility defects found in the 2026-12-21 pass.
+
+- **HIGH fix:** the strategy hint called `switchTab("hint")` — a tab that does not exist in the tab map (`chat`/`board`/`count`/`wallet`) — so every pane was set `hidden` and the whole sidebar blanked until another tab was clicked. The hint now writes into `#strategyOut` in its own always-visible "Strategy hint" panel, with no tab switch.
+- **MEDIUM fix (robustness/accessibility):** `switchTab` now guards unknown names with an early `if (!map[name]) return;`, so a future caller typo cannot silently hide all panes.
+- **Evidence:** [docs/GUI-ACCESSIBILITY-PASS-2026-12-21.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/GUI-ACCESSIBILITY-PASS-2026-12-21.md) — full suite **278 passed, 0 failed**, plus a live endpoint smoke test of the GUI-facing features on play sats only. Known gaps (stale honest-count doc headers, README/website version-copy drift) are recorded there, not hidden.
+- **Announcement:** [Discussion #129](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/129)
+- **Website (GitHub Pages):** https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/ — GUI accessibility section for PR #116.
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Honest gate:** both fixes are copy/behavior-only in the client; no betting math, no server, no gates touched. Real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally. Play sats now; exits never gated.
