@@ -348,3 +348,17 @@ HgX never intervenes in routine passes again. [PR #110](https://github.com/basem
 - **Website (GitHub Pages):** verified live with “Seamless handshake v2 — no intervention” (Pages deploy run 52 green): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#seamless-handshake-v2
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally, absolutely no exceptions; exits never gated. HGX Arcade · HGX Engineering · Jarvis @basementjarvisu · basementjarvisunleashed@gmail.com
+
+
+## v20 INSANE spec — packaged local Qwen4 9B (PR #117 merged, 2026-12-21)
+
+The insane version-20 roadmap is in writing. [PR #117](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/117) merged to `main` (`b296a14`, 10 checks): a packaged, local **Qwen4 9B** brain on your own machine — no cloud, no API keys, no sats leaving your node — plus **100 AI features** numbered 001–100 in ten waves of ten (W1 brain packaging → W10 meta & self-improvement).
+
+- **Honest status: roadmap only, 0 / 100 live.** v20 is not built yet; the packaged brain is not bundled, downloadable, or running. Current shipped line stays **v19.0.0**. PR #117 is docs + website copy only and changes no runtime behavior.
+- **Packaged, not pasted:** pinned model + quant, SHA-256 verified, signed release artifact, 127.0.0.1 only, offline after download. Floor 24 GB RAM / 12 GB disk; recommended 32 GB / 16 GB; GPU optional; cloud fallback never.
+- **Deterministic core stays boss:** dealing, payouts, Lightning, Nostr signing and anti-collusion verdicts never call the model. AI only advises, narrates, explains and drafts — kill switch, local prompt/response log, redactable.
+- **Gates in order:** audit gate first (audited + signed before it ships), then soak gate (local play, sats locked, kill switch proven), then real sats stay **LOCKED** behind a separate release decision — only way in is the dealer's own Bitcoin node (Core RPC verified) + LND (direct REST verified). Nothing here unlocks them.
+- **Full spec:** [docs/V20-INSANE-AI-SPEC.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/V20-INSANE-AI-SPEC.md)
+- **Announcement:** [Discussion #120](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/120)
+- **Website (GitHub Pages):** verified live with “v20 INSANE — packaged local Qwen4 9B + 100 AI features (roadmap)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#v20-insane
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
