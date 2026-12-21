@@ -385,3 +385,19 @@ Your node teaches your model, locally. [PR #121](https://github.com/basementjarv
 - **Website (GitHub Pages):** verified live with “v20 Qwen training — train your model on your node, LND, and real-sats play (spec)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#v20-qwen-training
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits never gated. Audit gate + Issue #14 gate any build.
+
+
+## Qwen4 9B counting-engine runtime roadmap (PR #125 merged, 2026-12-21)
+
+A smaller Qwen, narrating exact math — later. [PR #125](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/125) merged the Qwen4 9B counting-engine runtime roadmap.
+
+- **Honest status: roadmap only, not live.** No 9B model is bundled, downloaded, loaded, or called by the game today; no model weights ship in this repo.
+- **Later, locally:** a smaller Qwen4 model (~9B class) would run on the dealer's own laptop, next to their own Bitcoin Core + LND, as the presentation and reasoning layer over the exact-math counting engine — heat-map narration, deviation explanations, shoe-tape commentary, training drills, and "why this percentage" answers.
+- **Exact math stays exact:** all probabilities, EVs, counts, and payouts remain computed by the deterministic engine (`counting18.py`); a language model must never be the source of a number a player bets on. The v18.1 Kelly caveat (edge model not validated) carries over unchanged.
+- **Guardrails:** structured output only, numeric fields filled by the engine and validated number-for-number, loopback-only inference, operator-supplied weights, optional and off by default, no secrets in prompts, no training on player data.
+- **Proof gates before "live":** pin exact model + quant + SHA-256 and licence; numeric-fidelity tests; blind narration on/off comparison; latency/footprint proof on dealer hardware with the full stack up; packet-level privacy proof.
+- **Full roadmap:** [docs/QWEN9B-COUNTING-ENGINE.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/QWEN9B-COUNTING-ENGINE.md)
+- **Announcement:** [Discussion #127](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/127)
+- **Website (GitHub Pages):** verified live with “Roadmap — Qwen4 9B counting-engine runtime (not live)”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#qwen9b-counting-engine
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified).
