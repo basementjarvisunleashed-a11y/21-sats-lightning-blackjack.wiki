@@ -459,3 +459,14 @@ Coverage proven, counts honest. [PR #140](https://github.com/basementjarvisunlea
 - **Website (GitHub Pages):** verified live with "Coverage audit + honest-count recount — PR #140 + #141 merged": https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#coverage-honest-count-pr140-141
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified); exits never gated. No seeds/passwords, no mainnet funds.
+
+
+## Dependabot #107 + #108 merged (2026-12-21)
+
+The last two Dependabot workflow bumps are in. [PR #107](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/107) `docker/setup-buildx-action` 3 -> 4 merged `6c4496f`, checks 11/11 green. [PR #108](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/108) `actions/deploy-pages` 4 -> 5 merged `cece621`, checks 7/7 green, Pages deploy run #63 success.
+
+- **Published everywhere in-repo:** [PR #144](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/144) (README, CHANGELOG, DISCUSSIONS seed, website section).
+- **Announcement:** [Discussions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions)
+- **Website (GitHub Pages):** https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — #107 and #108 Done.
+- **Honest gate:** Issue #14 stays open, signet drill not run, operator-only. Real sats stay **LOCKED** — only way is dealer Bitcoin node + LND; exits never gated.
