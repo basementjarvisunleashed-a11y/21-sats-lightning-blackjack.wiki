@@ -511,3 +511,17 @@ The four sovereignty wiring gaps are documented and wired in the GUI. [PR #151](
 - **Website (GitHub Pages):** verified live with "Sovereignty wiring gaps 1-4 — PR #151 merged" (Pages deploy run 68 on `081297d`): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#gap-fixes-pr151
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #151 + #152 in Done (Done 75, Todo 1 = #14 LOCKED, In Progress 0)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) live on mainnet, gated. Issue #14 stays open.
+
+
+## Overnight backend v1-v20 sweep — PR #154 + #155 (2026-12-22)
+The overnight backend sweep is merged and published. [PR #154](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/154) merged (`6f5657c`, 14 checks passed) — *Overnight backend v1-v20 sweep B1-B10: cashu TOCTOU fix + gui escaping (298 tests)*, from the local Qwen overnight pass (Acer commits `469ac99..3b47fd8`, snapshot `e5c0dde`).
+- **B1:** Cashu TOCTOU double-spend lock + mark-spent-before-verify with rollback, clean unknown-quote `ValueError`, exits-never-gated guard; GUI sovereignty-strip escaping.
+- **B2–B9:** money / security / module / frontend / tools / docs sweeps.
+- **B10:** property + mutation-proof tests. **Verified: 298 tests passed.**
+- **Published in-repo:** [PR #155](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/155) merged (`6804f17`, 10 checks passed) — README latest, CHANGELOG, DISCUSSIONS seed, website section.
+- **Honest counts:** 79/21, 79/21, 35/65, 84/16, AI 0/100, registry 350.
+- **Known gaps (documented, not shipped):** STATUS never ready, no PR-description file, mock-melt truncation + LNbits async-paid.
+- **Announcement:** [Discussion #156](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/156) (Announcements; backend / documentation / security).
+- **Website (GitHub Pages):** verified live with "Overnight backend sweep — PR #154 merged" (Pages deploy run 69 green): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#overnight-pr154
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #154 + #155 in Done (77), status update posted; #14 stays in Todo (1).
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct gRPC/REST); exits never gated. Issue #14 (v20 operator rehearsal) remains the gate.
