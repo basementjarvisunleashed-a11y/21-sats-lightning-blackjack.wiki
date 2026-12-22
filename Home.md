@@ -525,3 +525,15 @@ The overnight backend sweep is merged and published. [PR #154](https://github.co
 - **Website (GitHub Pages):** verified live with "Overnight backend sweep — PR #154 merged" (Pages deploy run 69 green): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#overnight-pr154
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #154 + #155 in Done (77), status update posted; #14 stays in Todo (1).
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct gRPC/REST); exits never gated. Issue #14 (v20 operator rehearsal) remains the gate.
+
+
+## Overnight loops 4-9 — PR #157 + #158 merged (2026-12-22)
+
+The overnight loops 4–9 pass is merged and published. [PR #157](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/157) merged `49b7a39` — logger, replay guards, count18 fuzz, a11y guard; **319 tests verified**.
+
+- **Published in-repo:** [PR #158](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/158) merged `6da9e7f` — README, CHANGELOG, website `#overnight-loops-4-9`, `DISCUSSIONS.md` seed log.
+- **Honest counts unchanged:** bitcoin-only 79/21, sovereign 79/21, spectator 84/16, amp 0/100, registry 350.
+- **Announcement:** [Discussion #159](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/159) (pinned).
+- **Website (GitHub Pages):** verified live with "Overnight loops 4-9 — PR #157 merged": https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#overnight-loops-4-9
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified). Play sats are fake and free.
