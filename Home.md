@@ -483,3 +483,15 @@ Every local-Qwen pass, accounted three ways. [PR #146](https://github.com/baseme
 - **Website (GitHub Pages):** verified live with “Unsloth triple-check — every local-Qwen pass accounted”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#unsloth-triple-check (Pages deploy run 65 green on `6956d4b`).
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #146 in Done (71).
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct) + Nostr (NIP-07). Play sats now; real sats gated.
+
+
+## Amp AI-100 complete — PR #148 + #149 merged (2026-12-21)
+The amp 100/100/100 pass is complete. [PR #148](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/148) merged to `main` as `873ad88` (10 checks passed); [PR #149](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/149) merged as `8f3ea81` published it in-repo (README head/ship chain, CHANGELOG, DISCUSSIONS seed, website `#amp-ai100-pr148`).
+- **AI hundred:** [docs/FEATURES-100-AI.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/FEATURES-100-AI.md) — 100 rows (10 categories × 10, IDs `ai20_001`..`ai20_100`), generated directly from the numbered list in [docs/V20-INSANE-AI-SPEC.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/V20-INSANE-AI-SPEC.md). **All roadmap — 0 live / 100 roadmap, honest.** No sidecar code ships; audit gate first.
+- **CI drift guard:** `tests/test_honest_counts.py::test_ai_doc_matches_v20_spec` — the doc must match the spec list exactly (100 rows, all roadmap, names in order); fails CI on drift.
+- **Proof:** 289/289 tests passed (full suite, local Python 3.13); guard test parsed 100 spec items / 100 doc rows, all roadmap.
+- **Honest counts:** Bitcoin-only **79 live / 21 roadmap** · sovereign **79 live / 21 roadmap** · AI **0/100** (earlier 87/83 figures were wrong row-counts, superseded by the #141 recount against code).
+- **Announcement:** [Discussion #150](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/150) (Announcements, pinned; documentation).
+- **Website (GitHub Pages):** verified live with “Amp 100/100/100 complete — PR #148 merged”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#amp-ai100-pr148 (Pages deploy run 67 green on `8f3ea81`; run 66 green on `873ad88`).
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #148 + #149 in Done (73); description, README and status update published; Todo: #14 only.
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits never gated. Issue #14 stays open until live drill proof lands.
