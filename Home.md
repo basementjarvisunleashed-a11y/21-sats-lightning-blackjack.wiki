@@ -495,3 +495,19 @@ The amp 100/100/100 pass is complete. [PR #148](https://github.com/basementjarvi
 - **Website (GitHub Pages):** verified live with “Amp 100/100/100 complete — PR #148 merged”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#amp-ai100-pr148 (Pages deploy run 67 green on `8f3ea81`; run 66 green on `873ad88`).
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #148 + #149 in Done (73); description, README and status update published; Todo: #14 only.
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) locally; exits never gated. Issue #14 stays open until live drill proof lands.
+
+
+## Sovereignty wiring gaps 1-4 — PR #151 + #152 (2026-12-22)
+
+The four sovereignty wiring gaps are documented and wired in the GUI. [PR #151](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/151) (`docs+gui: sovereignty wiring gaps 1-4`, merged `b30b46c`) plus publish [PR #152](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/152) (merged `081297d`).
+
+- **Gap 1 bitcoin-only:** docs carry four explicit tables (allow-list, ban-list, network rules, GUI proof); GUI adds a `0/21 roadmap` panel. The one live gate stays live.
+- **Gap 2 sovereign:** docs specify the handshake (5/5) and the escrow state machine; GUI adds roadmap panels for escrow (`0/4`), multisig (`0/6`) and Tor (`0/3`), labelled roadmap, not live.
+- **Gap 3 rail:** GUI adds a `0/65 roadmap` panel; docs cover anti-collusion (2/2), fair rotation (`0/3`) and spectated tables (`0/3`).
+- **Gap 4 spectator:** GUI adds a `0/16 roadmap` panel; docs cover the v19 spectator rail (4/4).
+- **Proof:** PR #151 — 291 tests passed, 350-feature registry, health 19, 6 checks passed. PR #152 — docs-only publish, 6 checks passed.
+- **Honest counts unchanged:** bitcoin **79 live / 21 roadmap** · sovereign **79 live / 21 roadmap** · rail **35 live / 65 roadmap** · spectator **84 live / 16 roadmap** · AI **0 live / 100 roadmap**. Roadmap panels document the wiring; they do not claim the features are live.
+- **Announcement:** [Discussion #153](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/153) (Announcements, pinned)
+- **Website (GitHub Pages):** verified live with "Sovereignty wiring gaps 1-4 — PR #151 merged" (Pages deploy run 68 on `081297d`): https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#gap-fixes-pr151
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #151 + #152 in Done (Done 75, Todo 1 = #14 LOCKED, In Progress 0)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified) live on mainnet, gated. Issue #14 stays open.
