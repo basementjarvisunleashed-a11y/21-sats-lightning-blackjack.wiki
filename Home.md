@@ -470,3 +470,16 @@ The last two Dependabot workflow bumps are in. [PR #107](https://github.com/base
 - **Website (GitHub Pages):** https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — #107 and #108 Done.
 - **Honest gate:** Issue #14 stays open, signet drill not run, operator-only. Real sats stay **LOCKED** — only way is dealer Bitcoin node + LND; exits never gated.
+
+
+## Unsloth triple-check — every local-Qwen pass accounted (PR #146 merged, 2026-12-21)
+
+Every local-Qwen pass, accounted three ways. [PR #146](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/146) merged to `main` as `6956d4b` (6 checks passed) — docs-only, no code, betting math, or gates changed.
+
+- **Triple-check:** [docs/UNSLOTH-TRIPLE-CHECK-2026-12-21.md](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/UNSLOTH-TRIPLE-CHECK-2026-12-21.md) — checked against every closed PR on GitHub, the in-repo surfaces (README ship chain, CHANGELOG, DISCUSSIONS seed, docs index, website), and the STATUS.json handshake contract + honest counts + real-sats gate. The pass table lists 26 local-Qwen / Unsloth passes, all merged, from the `/gui` surface (#49) through the coverage/honest-count publish (#142); superseded duplicates (#90, #93, #96, #115, #119, #122) reconciled, nothing lost. At audit time `main` was `13365a8` (PR #144 merged), no open PRs, only Issue #14 open.
+- **Gaps fixed in #146:** README main head `cece621` → `13365a8`, tests badge 244 → 286, ship chain appended #142/#144; website Dependabot section corrected from “#107/#108 pending” to merged.
+- **Honest gaps:** the amp 100 Bitcoin + 100 AI + 100 sovereign pass is still uncommitted on the Acer; the STATUS.json mirror still reads `ready_for_handover` for PR #137 (already merged — idle flip is Qwen’s next pass); Issue #14’s signet drill has not run.
+- **Announcement:** [Discussion #147](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/147) (Announcements, pinned; documentation).
+- **Website (GitHub Pages):** verified live with “Unsloth triple-check — every local-Qwen pass accounted”: https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#unsloth-triple-check (Pages deploy run 65 green on `6956d4b`).
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) — PR #146 in Done (71).
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct) + Nostr (NIP-07). Play sats now; real sats gated.
