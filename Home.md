@@ -537,3 +537,16 @@ The overnight loops 4–9 pass is merged and published. [PR #157](https://github
 - **Website (GitHub Pages):** verified live with "Overnight loops 4-9 — PR #157 merged": https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#overnight-loops-4-9
 - **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 - **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified). Play sats are fake and free.
+
+
+## Final Loop10 — PR #161 merged (2026-12-22)
+
+The final Loop10 guard is merged and published. [PR #161](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/161) merged `d04e32e` — counting18 non-finite/overflow guard, **322 tests**, 10 checks passed.
+
+- **Guard:** rejects bool / NaN / inf / negative / non-finite inputs before math; overflow-safe shoe/bet handling.
+- **Final HGX update:** [#160](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/160)
+- **Published in-repo:** [PR #163](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/163) (README, DISCUSSIONS.md, website)
+- **Announcement:** [Discussion #164](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/164) (pinned)
+- **Website (GitHub Pages):** https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/#final-loop10-pr161
+- **Board:** [Roadmap & Release Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+- **Honest gate:** real sats stay **LOCKED** — only way is dealer Bitcoin node (Core RPC verified) + LND (direct REST verified). Play sats now; exits never gated.
